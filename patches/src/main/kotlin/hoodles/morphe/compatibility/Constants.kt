@@ -67,6 +67,13 @@ object Compat {
         targets = listOf(AppTarget("7.20.0.2606230000"))
     )
 
+    val CIB_PAY = Compatibility(
+        name = "CIB Pay",
+        packageName = "com.emcrey.cibpay",
+        appIconColor = 0x005BAC,
+        targets = listOf(AppTarget("1.0.1.0", versionCode = 55))
+    )
+
     val DAILY_POCKET = Compatibility(
         name = "Daily Pocket",
         packageName = "kr.co.yjteam.dailypay",
